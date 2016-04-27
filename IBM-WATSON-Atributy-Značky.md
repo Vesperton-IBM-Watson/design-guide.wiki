@@ -1,6 +1,5 @@
 ![IBM WATSON](http://thefuzzyedge.net/wp-content/uploads/2015/11/Logo-IBM-Watson.png)
 
-![ibm watson speech](https://apps.admin.ibmcloud.com/image/vendor/trial/sbscTrial_BA1TRIAL.png)
 
 # **Watson mi rozumí.**
 
