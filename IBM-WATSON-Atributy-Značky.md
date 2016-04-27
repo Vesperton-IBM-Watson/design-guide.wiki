@@ -37,15 +37,15 @@
 
  #  Watson zavádí důvěru mezi člověkem a AI
 
-Poskytuje založené na důkazech, důvěra váha, nestranné a zcela transparentní výsledky.
-Platí aktuální a relevantní informace, odborné znalosti a data.
-Změní svou úroveň důvěry, protože přijímá nové informace.
+Poskytuje důvěru založenou na logických důkazech, nestranných a zcela transparentních výsledcích.
+Používá aktuální a relevantní informace, odborné znalosti a data.
+Mění se i úroveň důvěry, protože přijímá nové informace a tím se důvěra zvětšuje.
 Zajišťuje bezpečnost dat a soukromí.
 Má laditelné prahy přesnosti.
 
 # Watson má nekonečnou schopnost vhledu
 
-* Používá všechna data v pohybu, včetně časových a prostorových.
+* Používá všechna data v pohybu, včetně časových a prostorových.5D
 * Používá všechny typy Analytics.
 * Není omezen datové strukturou nebo objemem dat.
 * Poskytuje virtuální pohled na data, bez ohledu na fyzické umístění nebo původ (data a federace, replikace, synchronizace    a virtualizace).
